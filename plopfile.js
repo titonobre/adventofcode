@@ -1,5 +1,6 @@
-import { dirname, resolve } from "path";
-import { fileURLToPath } from "url";
+import { dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
 import { selectAll } from "css-select";
 import render from "dom-serializer";
 import { parseDocument } from "htmlparser2";

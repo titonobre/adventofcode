@@ -4,14 +4,13 @@
   "private": "true",
   "type": "module",
   "devDependencies": {
-    "cacache": "^19.0.1",
-    "css-select": "^5.1.0",
-    "dom-serializer": "^2.0.0",
-    "dotenv": "^16.4.5",
-    "htmlparser2": "^9.1.0",
-    "node-fetch": "^3.3.2",
-    "plop": "^4.0.1",
-    "turndown": "^7.2.0"
+    "cacache": "^21.0.2",
+    "css-select": "^7.0.0",
+    "dom-serializer": "^3.1.1",
+    "dotenv": "^18.0.10",
+    "htmlparser2": "^12.0.0",
+    "plop": "^4.0.5",
+    "turndown": "^7.2.5"
   },
   "scripts": {
     "plop": "plop",
