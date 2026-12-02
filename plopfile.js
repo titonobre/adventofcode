@@ -43,7 +43,7 @@ turndownService.addRule("strikethrough", {
 });
 
 const markdownReplacements = [
-  [/`_(.*)_`/gi, "_`$1`_"], // italic code
+  [/`_([^`]*?)_`/g, "_`$1`_"], // italic code
 ];
 
 // Cache
